@@ -1,5 +1,6 @@
 # Comfort Resonance Map v21
 
+aaaaaaaaaaaaaa
 ポジティブ系の候補を広めに比較する版です。
 
 ## 系統
